@@ -95,7 +95,7 @@ com.ilyas.meeting14
 
 ## Firebase Screenshot
 
-![Firebase Screenshot](screenshots/firebase_screenshot.png)
+![Firebase Screenshot](screenshots/firebase_screenshot.jpg)
 
 ---
 
