@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "869262734220",
+    "project_id": "meeting14",
+    "storage_bucket": "meeting14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869262734220:android:e17f091db61bd7c0ae9ca9",
+        "android_client_info": {
+          "package_name": "com.ilyas.meeting14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJXI3OAd-gB4J-MlBV4MtrXm_o9ZL8aqo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
